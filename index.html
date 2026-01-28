@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width">
+    <title> CONVERSOR </title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="header-principal">
+        <h1>CONVERSOR DE MONEDES</h1>
+    </header>
+
+    <div class="converter-container">   
+        
+        <div class="input-grup">
+            <label for="quantitat">Quantitat</label>
+            <input type="number" id="quantitat"><!-- aqui se crea el contenedor donde se escribirá la quant. a canviar -->
+        </div>
+
+        <div class="escollir-moneda">
+            <p> Divisa </p> 
+            <select id="moneda-origen">
+                <option value="EUR"> € EUR - EURO </option>
+                <option value="USD"> $ USD - DOLAR USA </option>
+                <option value="GBP"> £ GBP - LLIURA ESTERLINA </option>
+                <option value="JPY"> ¥ JPY - IEN JAPONÈS </option>
+            </select>
+
+            <p> Importar a </p>
+            <select id="moneda-desti">
+                <option value="EUR"> € EUR - EURO </option>
+                <option value="USD"> $ USD - DOLAR USA </option>
+                <option value="GBP"> £ GBP - LLIURA ESTERLINA </option>
+                <option value="JPY"> ¥ JPY - IEN JAPONÈS </option>
+            </select>
+        </div>
+
+        <button id="boto-convertir">CONVERSIÓ</button>
+        
+        <div id="resultat" class="resultat-display">
+            <input type="text" id="resultat-conversio" readonly>
+            <!-- es para crear un sitio en vacio para que js enseñe aquí el resultado -->
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+ 
